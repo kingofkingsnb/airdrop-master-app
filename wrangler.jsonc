@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "aidrop-master",
+  "compatibility_date": "2026-05-01",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "airdrop"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
